@@ -1,0 +1,1 @@
+Web Storm is installed successfully.
