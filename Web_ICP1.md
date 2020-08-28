@@ -12,7 +12,13 @@ In Web ICP1 ,we became familiar with the tools like GitHub desktop and WebStorm 
 
 6. Created a wiki page for your first ICP(Web_ICP1) and explained about the ICP
 
-7. 
+7. Fork an existing repository (https://github.com/angular/angular)
+
+8.Created a branch for my repo and made a pull request
+
+9.Created an issue and described my pull request 
+
+10.Sync both local repositories with the source and documentation folders with the remote repository
 
 
 
