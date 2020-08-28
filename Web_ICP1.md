@@ -10,7 +10,10 @@ In Web ICP1 ,we became familiar with the tools like GitHub desktop and WebStorm 
 
 5. Details about my repository in README.MD file
 
-6.
+6. Created a wiki page for your first ICP(Web_ICP1) and explained about the ICP
+
+7. 
+
 
 
 
