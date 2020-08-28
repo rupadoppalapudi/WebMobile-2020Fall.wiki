@@ -24,7 +24,7 @@ In Web ICP1 ,we became familiar with the tools like GitHub desktop and WebStorm 
 
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP1/Documentation/5.png)
 
-6. Created a wiki page for your first ICP(Web_ICP1) and explained about the ICP
+6. Created a wiki page for first ICP(Web_ICP1) and explained about the ICP
 
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP1/Documentation/6.png)
 
