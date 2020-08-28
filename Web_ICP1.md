@@ -8,7 +8,10 @@ In Web ICP1 ,we became familiar with the tools like GitHub desktop and WebStorm 
 
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP1/Documentation/2_2.png)
 
-3. Taken the screenshots of the repository creation and kept them in the documentation folder in the local repository and synced it to the remote repository.
+3. Captured the screenshots of the repository creation and kept them in the documentation folder in the local repository and synced it to the remote repository.
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP1/Documentation/3_1.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP1/Documentation/3_2.png)
 
 4. Created an HTML document named "index.html" and placed it in the source folder
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP1/Documentation/4.png)
@@ -33,6 +36,7 @@ In Web ICP1 ,we became familiar with the tools like GitHub desktop and WebStorm 
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP1/Documentation/9_2.png)
 
 10.Sync both local repositories with the source and documentation folders with the remote repository
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP1/Documentation/10.png)
 
 
 
