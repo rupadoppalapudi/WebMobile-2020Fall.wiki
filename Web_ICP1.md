@@ -2,6 +2,8 @@ In Web ICP1 ,we became familiar with the tools like GitHub desktop and WebStorm 
 
 1. WebStorm is installed successfully.
 
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP1/Documentation/1.png)
+
 2. Created a GitHubaccount. Created a WebMobile-2020Fall repository in remote GitHub and Cloned it to my local machine. Created 2 (Source and Documentation) directories in local GitHub.
 
 3. Taken the screenshots of the repository creation and kept them in the documentation folder in the local repository and synced it to the remote repository.
