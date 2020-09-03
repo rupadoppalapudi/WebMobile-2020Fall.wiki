@@ -1,5 +1,6 @@
 ## **HTML Task**
 **1.Create an HTML document named "index.html".**
+
 Created an HTML document named "index.html" in 1_htmlTask folder(in source folder of Web_ICP2).
 
 **2.The page should contain**
@@ -33,9 +34,9 @@ The web page build by using all the given HTML elements is as follows,
 
 ![output](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP2/Documentation/1_7outupt.png)
 
-![output](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP2/Documentation/1_8output.png)
-
 Image: when we click on the image, it navigates to the location of image in new tab
+
+![output](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP2/Documentation/1_8output.png)
 
 ## **CSS Task**
 **1.Download the Source Code and run the starter code given in the'Inclass'folder with WebStorm
@@ -55,9 +56,12 @@ The stylesheet used for styling the html page is as follows,
 
 ![output](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP2/Documentation/2_4output.png)
 
+Recently opened tabs: when we click on recently opened tabs, it navigates to the respective browsers
+
 ![output](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP2/Documentation/2_5output.png)
 
-**3.As shown in the Image II, create a 'cube-shaped color grid' using HTML <div>, <span> elements and CSS elements**
+**3.As shown in the Image II, create a 'cube-shaped color grid' using HTML div, span elements and CSS elements**
+
 **•Each color grid should be 70 × 70**
 **•The cube should be center-aligned**
 **•No mandatory of colors (you can choose colors of your like)**
