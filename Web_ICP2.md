@@ -1,7 +1,8 @@
 ## **HTML Task**
 **1.Create an HTML document named "index.html".**
-Created an HTML document named "index.html" in 1_htmlTask(in source folder of Web_ICP2
-**2.The page should contain **
+Created an HTML document named "index.html" in 1_htmlTask(in source folder of Web_ICP2.
+
+**2.The page should contain**
 **•paragraphs**
 **•Headings**
 **•unordered list**
@@ -30,7 +31,7 @@ The web page build by using all the given HTML elements is as follows,
 
 ![output](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP2/Documentation/1_6output.png)
 
-![output](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP2/Documentation/1_7output.png)
+![output](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP2/Documentation/1_7outupt.png)
 
 ![output](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP2/Documentation/1_8output.png)
 
