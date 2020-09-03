@@ -11,10 +11,28 @@ Created an HTML document named "index.html" in 1_htmlTask(in source folder of We
 **•images at appropriate locations in the HTML file and should be clickable,i.e.,when you click the image, it should redirect you to the location of the image in a new tab**
 **•any relevant video/YouTube video. The video should have controls like play, pause, etc.**
 
-The source code to accomplish this task is as follows,
+The html code to accomplish this task is as follows,
+
+![html_code](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP2/Documentation/1_1html.png)
+
+![html_code](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP2/Documentation/1_2html.png)
+
+![html_code](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP2/Documentation/1_3html.png)
+
+The stylesheet used for styling the html page is as follows,
+
+![css_code](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP2/Documentation/1_4css.png)
 
 ### **Output:**
 The web page build by using all the given HTML elements is as follows,
+
+![output](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP2/Documentation/1_5output.png)
+
+![output](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP2/Documentation/1_6output.png)
+
+![output](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP2/Documentation/1_7output.png)
+
+![output](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP2/Documentation/1_8output.png)
 
 Image: when we click on the image, it navigates to the location of image in new tab
 
@@ -24,12 +42,28 @@ Image: when we click on the image, it navigates to the location of image in new 
 
 The source code to accomplish this task is as follows,
 
+![html_code](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP2/Documentation/2_1html.png)
+
+![html_code](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP2/Documentation/2_2html.png)
+
+![css_code](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP2/Documentation/2_3css.png)
+
 ### **Output:**
+
+![output](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP2/Documentation/2_4output.png)
+
+![output](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP2/Documentation/2_5output.png)
 
 **3.As shown in the Image II, create a 'cube-shaped color grid' using HTML <div>, <span> elements and CSS elements**
 **•Each color grid should be 70 × 70**
 The source code to accomplish this task is as follows,
 
+![html_code](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP2/Documentation/3_1html.png)
+
+![css](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP2/Documentation/3_2css.png)
+
 ### **Output:**
 **•The cube should be center-aligned**
 **•No mandatory of colors (you can choose colors of your like)**
+
+![output](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP2/Documentation/3_3output.png)
