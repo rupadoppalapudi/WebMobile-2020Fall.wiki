@@ -21,6 +21,8 @@ The html code to accomplish this task is as follows,
 
 ![html_code](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP2/Documentation/1_3html.png)
 
+![html code](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP2/Documentation/1_4html.png)
+
 The stylesheet used for styling the html page is as follows,
 
 ![css_code](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP2/Documentation/1_4css.png)
@@ -33,6 +35,8 @@ The web page build by using all the given HTML elements is as follows,
 ![output](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP2/Documentation/1_6output.png)
 
 ![output](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP2/Documentation/1_7outupt.png)
+
+![output](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP2/Documentation/1-10output.png)
 
 Image: when we click on the image, it navigates to the location of image in new tab
 
