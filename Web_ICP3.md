@@ -1,3 +1,5 @@
+Name: Rupa Sri Doppalapudi
+
 **Topics:** The basics of Bootstrap, especially the Grid Layout in Bootstrap, the fundamentals of RWD (Responsive Web Design), and some JavaScript.
 **Programming elements:** Bootstrap, JavaScript
 
