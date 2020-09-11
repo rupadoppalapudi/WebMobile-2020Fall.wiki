@@ -7,7 +7,7 @@ a.Build the game of rock paper scissors using JavaScript
 b.A basic UI will be necessary
 c.Hint: You can use a random number generator and conditional statements to build the application (by comparing the numbers)
 
-**Source Code:**
+### **Source Code:**
 
 ### HTML File:
 
@@ -21,7 +21,7 @@ c.Hint: You can use a random number generator and conditional statements to buil
 
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP3/Documentation/1_4CSS.png)
 
-JavaScript:
+### JavaScript:
 
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP3/Documentation/1_5JS.png)
 
@@ -29,7 +29,7 @@ JavaScript:
 
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP3/Documentation/1_7JS.png)
 
-Output:
+### Output:
 
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP3/Documentation/1_8Output.png)
 
@@ -40,7 +40,7 @@ Output:
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP3/Documentation/1_11Lose.png)
 
 
-HTML:
+### HTML:
 
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP3/Documentation/2_1HTML.png)
 
@@ -48,7 +48,7 @@ HTML:
 
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP3/Documentation/2_3HTML.png)
 
-Output:
+### Output:
 
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP3/Documentation/2_4Output.png)
 
