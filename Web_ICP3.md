@@ -9,13 +9,13 @@ c.Hint: You can use a random number generator and conditional statements to buil
 
 **Source Code:**
 
-HTML File:
+### HTML File:
 
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP3/Documentation/1_1HTML.png)
 
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP3/Documentation/1_2HTML.png)
 
-CSS:
+### CSS:
 
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP3/Documentation/1_3CSS.png)
 
@@ -40,6 +40,22 @@ Output:
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP3/Documentation/1_11Lose.png)
 
 
+HTML:
 
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP3/Documentation/2_1HTML.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP3/Documentation/2_2HTML.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP3/Documentation/2_3HTML.png)
+
+Output:
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP3/Documentation/2_4Output.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP3/Documentation/2_5Output.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP3/Documentation/2_6Output.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP3/Documentation/2_7Output.png)
 
 
