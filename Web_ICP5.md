@@ -47,8 +47,10 @@ When we enter text for to-do in the input field provided and select the due date
 
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP5/documentation/1_8output.png)
 
-When
+When the user clicks on delete button of the task, the respective task will get deleted as follows,
 
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP5/documentation/1_9output.png)
+
+When the user clicks selects the checkbox once the task is done, the task status is shown as Done and counter time will be freezed as follows,
 
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP5/documentation/1_10output.png)
