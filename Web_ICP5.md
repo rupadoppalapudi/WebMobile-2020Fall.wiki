@@ -39,9 +39,16 @@ Used HTML for designing the web page, CSS for styling and typescript to determin
 
 ### Output:
 
+When we run application using the command ng serve, we will get the following output,
+
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP5/documentation/1_7output.png)
+
+When we enter text for to-do in the input field provided and select the due date and time and click on Save Todo button, the countdown timer on the page provides a continuously decrementing display of the months, days, hours, minutes, and seconds for each user-entered to-do task individually.The output is as follows,
 
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP5/documentation/1_8output.png)
 
+When
+
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP5/documentation/1_9output.png)
 
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP5/documentation/1_10output.png)
