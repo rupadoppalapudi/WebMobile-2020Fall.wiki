@@ -23,8 +23,6 @@ Used HTML for designing the web page, CSS for styling and typescript to determin
 
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP5/documentation/1_1code.png)
 
-![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP5/documentation/1_1code.png)
-
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP5/documentation/1_2code.png)
 
 ### HTML Code:
