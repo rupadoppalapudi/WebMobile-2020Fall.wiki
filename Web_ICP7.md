@@ -26,7 +26,9 @@ when click on edit button, navigates to book-edit.component
 
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP7/documentation/7_code.png)
 
-![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP7/documentation/8_code.png)
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP7/documentation/8_1css.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP7/documentation/8_2css.png)
 
 ### Output:
 The output is as follows,
