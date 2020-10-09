@@ -33,20 +33,38 @@ when click on edit button, navigates to book-edit.component
 ### Output:
 The output is as follows,
 
+Click on 'ADD BOOK' button,
+
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP7/documentation/9_output.png)
+
+Click on 'save' button,
 
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP7/documentation/10_output.png)
 
+Click on 'edit' button,
+
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP7/documentation/11_output.png)
+
+Do the respective changes to the record and click on 'UPDATE' button,
 
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP7/documentation/12_output.png)
 
+The recorded is updated,
+
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP7/documentation/13_output.png)
+
+Go to home/book list screen,
 
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP7/documentation/14_output.png)
 
+Select a record and click on delete button,
+
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP7/documentation/15_output.png)
 
+The respective record is deleted from the book list,
+
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP7/documentation/16_output.png)
+
+The respective record is also deleted from the database,
 
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP7/documentation/17_output.png)
