@@ -2,8 +2,7 @@
 ### Lesson7: MEAN Stack
 ### Lesson Overview:In this lesson, learned about MongoDB, Express.js, NodeJS, and MEAN stack.
 ### Programming elements:MongoDB, Express.js, Node.js,and MEAN stack
-Instructions to execute Source Code: LibraryManagementSystemStep1: Start the Mongo Server(Refer Installation PPT)Step2:Install node modules (command: 'npm install')Step3: Start node server (command: 'npm run start')Step4: Navigate to localhost (http://localhost:3000/) to display and interact with the application
-Note: If your nodeversion is less than v11, no update is required.If your nodeversion is greater than or equal to v12,run'npm install node-sass' before running 'npm install'command.
+
 ### In Class Programming (ICP):
 In the above use case, implement update and delete functionality (user should able to update the book details and delete the book from the database)
 
@@ -12,7 +11,40 @@ First, downloaded mongo db and as the version is greater than v12 used command n
 ### **Code:**
 **npm run start --> package.json(./bin/www) --> app.js --> book.js**
 
-3 
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP7/documentation/1_code.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP7/documentation/2_code.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP7/documentation/3_code.png)
 
 app.js --> dist/mean-angular6 --> index.html --> main.ts --> app.module.ts --> from here it navigates to the respective components 
 when click on edit button, navigates to book-edit.component
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP7/documentation/5_code.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP7/documentation/6_code.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP7/documentation/7_code.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP7/documentation/8_code.png)
+
+### Output:
+The output is as follows,
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP7/documentation/9_output.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP7/documentation/10_output.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP7/documentation/11_output.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP7/documentation/12_output.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP7/documentation/13_output.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP7/documentation/14_output.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP7/documentation/15_output.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP7/documentation/16_output.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_ICP7/documentation/17_output.png)
