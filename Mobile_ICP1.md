@@ -12,3 +12,34 @@ Simple Login: Create a basic login application. Understand the starter code give
 ### Source code:
 
 Create a basic login application. For that, first installed the java(jdk) and android studio.
+The source code is as follows,
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP1/Documentation/code_1.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP1/Documentation/code_2.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP1/Documentation/code_3.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP1/Documentation/code_4.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP1/Documentation/code_5.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP1/Documentation/code_6.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP1/Documentation/code_7.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP1/Documentation/code_8.png)
+
+
+### Output:
+The output is as follows,
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP1/Documentation/output_1.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP1/Documentation/output_2.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP1/Documentation/output_3.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP1/Documentation/output_4.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP1/Documentation/output_5.png)
