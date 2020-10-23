@@ -34,12 +34,17 @@ The source code is as follows,
 ### Output:
 The output is as follows,
 
+This is the login screen where we can enter our credentials to login to the application.
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP1/Documentation/output_1.png)
 
+The credentials are given on the login screen can be seen in the below screenshot.
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP1/Documentation/output_2.png)
 
+After successful login we will be navigated to the Home screen and also we can see the logout button.
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP1/Documentation/output_3.png)
 
+Once we click on the logout we will be navigated to the login screen.
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP1/Documentation/output_4.png)
 
+If we try to login with wrong credentials it will throw a error.
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP1/Documentation/output_5.png)
