@@ -56,21 +56,27 @@ My pizza app icon is as follows,
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP2/Documentation/Output_0.png)
 
 This is the home screen of the application where we can order the pizza when we click on Find Food.
+
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP2/Documentation/Output_1.png)
 
 When we click on the Find Food we navigate to this screen where we can customize our pizza by selecting toppings, size and the quantity.
+
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP2/Documentation/Output_2.png)
 
 When we click on Summary we can see the order details to make sure if the order is correct. If any modifications are needed we can click on Back to Order.
+
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP2/Documentation/Output_3.png)
 
 We will be back to the order screen when we click on the Back to Order button and if required we can update the order.
+
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP2/Documentation/Output_4.png)
 
 And when we click on the Order, the order is placed and we will be navigated to the share screen where we can see different ways to share with.
+
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP2/Documentation/Output_5.png)
 
 When clicked on the Gmail application on the share screen an email will be composed with the order details.
+
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP2/Documentation/Output_6.png)
 
 
