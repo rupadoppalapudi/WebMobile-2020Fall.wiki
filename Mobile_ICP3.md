@@ -2,8 +2,12 @@
 ## Mobile_Lesson3: Developing earthquake information application for Android
 ### Lesson Overview:
 This lesson helps understand some important aspects of Android, such as fetching JSON data from APIs, parsing the JSON data, handling errors, using the Async Task Class, and some Java elements along with usage of List View.
-Programming elements: RESTful Services, List View, Adapter, Recycling, Multi-Threading and Async Task
-API endpoint: https://earthquake.usgs.gov/fdsnws/event/1/
+
+### Programming elements: 
+RESTful Services, List View, Adapter, Recycling, Multi-Threading and Async Task
+
+### API endpoint: 
+https://earthquake.usgs.gov/fdsnws/event/1/
 
 ### In Class Programming (ICP):
 ### Earthquake Info App: 
@@ -15,7 +19,7 @@ Create a mobile application with the following requirements.
 ### Source code:
 The source code is as follows,
 
-Output:
+### Output:
 The output is as follows,
 
 This is the main activity of the application where we can see a list of earthquakes with the respective information.
