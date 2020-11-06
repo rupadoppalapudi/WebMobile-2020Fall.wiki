@@ -44,16 +44,16 @@ The output is as follows,
 
 This is the main activity of the application where we can see a list of earthquakes with the respective information.
 
-https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP3/Documentation/Output_1.png
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP3/Documentation/Output_1.png)
 
 On clicking on any of the above Earthquake item, we will be directed to the webpage of USGS, which contains further information about the earthquake in the web browser as shown below,
 
-https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP3/Documentation/Output_2.png
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP3/Documentation/Output_2.png)
 
-https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP3/Documentation/Output_3.png
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP3/Documentation/Output_3.png)
 
-https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP3/Documentation/Output_4.png
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP3/Documentation/Output_4.png)
 
-https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP3/Documentation/Output_5.png
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP3/Documentation/Output_5.png)
 
-https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP3/Documentation/Output_6.png
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP3/Documentation/Output_6.png)
