@@ -17,7 +17,7 @@ Create a mobile application with the following requirements.
 3. Follow all the three TODO instructions in the QueryUtils.java file and two more TODO instructions in the EarthquakeActivity.java file and AndroidManifest.xml to complete the functionality
 
 ### Source code:
-The source code is as follows,
+Created an Earthquake Info application to display a list of earthquakes with information and by clicking any Earthquake item, the user will be directed to the webpage of USGS. The source code is as shown below,
 
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP3/Documentation/Code_1.png)
 
