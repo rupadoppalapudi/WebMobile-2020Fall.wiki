@@ -49,16 +49,22 @@ The source code is as shown below,
 ### Output:
 The output is as follows,
 
+This is the home screen where we can see the four buttons with four different features when clicked.
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP4/Documentation/Output_1.png)
 
+So when we click on the locate me button it shows the current location.
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP4/Documentation/Output_2.png)
 
+When we click on the click photo button it navigates to other screen, where we can see access camera option.
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP4/Documentation/Output_3.png)
 
+The camera is opened when we click on the access camera button and we can take pictures here.
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP4/Documentation/Output_4.png)
 
+The taken pictures are showed here.
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP4/Documentation/Output_5.png)
 
+When we click on the record we can see different options that are quite common in the record screen.
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP4/Documentation/Output_6.png)
 
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP4/Documentation/Output_7.png)
@@ -67,6 +73,7 @@ The output is as follows,
 
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP4/Documentation/Output_9.png)
 
+When we click on storage we can see different options one is to save the data and the other is to load the saved data.
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP4/Documentation/Output_10.png)
 
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP4/Documentation/Output_11.png)
