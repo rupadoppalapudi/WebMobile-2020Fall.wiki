@@ -1,7 +1,7 @@
 ## Name: Rupa Sri Doppalapudi
 ## Mobile_Lesson5: Working with SQLite and Firebase
 ### Lesson Overview:
-In this lesson, we are going to discussSQLite and Firebase databases.
+In this lesson, we are going to discuss SQLite and Firebase databases.
 ### Programming elements:
 SQLite, Firebase,and CRUD operations in both databases
 ### In Class Programming (ICP):
