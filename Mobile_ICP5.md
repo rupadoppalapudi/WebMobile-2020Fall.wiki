@@ -44,26 +44,43 @@ The output is as follows,
 ### Task_2: Firebase:
 Created an Firebase application to signup or sign-in the user. Added the functionalities of logout and delete the user account to the application. The source code is as follows,
 
-https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/code2_0.png
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/code2_0.png)
 
-https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/code2_1.png
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/code2_1.png)
 
-https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/code2_2.png
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/code2_2.png)
 
-https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/code2_3.png
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/code2_3.png)
 
-https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/code2_4.png
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/code2_4.png)
 
-https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/code2_5.png
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/code2_5.png)
 
-https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/code2_6.png
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/code2_6.png)
 
-https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/code2_7.png
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/code2_7.png)
 
-https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/code2_8.png
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/code2_8.png)
 
-https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/code2_9.png
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/code2_9.png)
 
 ### Output:
 The output is as follows,
 
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/Output2_1.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/Output2_2.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/Output2_3.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/Output2_4.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/Output2_5.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/Output2_6.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/Output2_7.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/Output2_8.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/Output2_9.png)
