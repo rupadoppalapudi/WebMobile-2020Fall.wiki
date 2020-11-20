@@ -20,11 +20,50 @@ SQLite, Firebase,and CRUD operations in both databases
 ### Task_1: SQLite:
 Created an SQLite application to display employee and employer details. Added the functionalities of deleting employee or employer details and Updating employee details to the application. The source code is as follows,
 
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/Code1_3.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/Code1_4.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/Code1_5.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/Code1_6.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/Code1_7.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/Code1_8.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/Code1_9.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/Code1_10.png)
+
 ### Output:
 The output is as follows,
+
+
 
 ### Task_2: Firebase:
 Created an Firebase application to signup or sign-in the user. Added the functionalities of logout and delete the user account to the application. The source code is as follows,
 
+https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/code2_0.png
+
+https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/code2_1.png
+
+https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/code2_2.png
+
+https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/code2_3.png
+
+https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/code2_4.png
+
+https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/code2_5.png
+
+https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/code2_6.png
+
+https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/code2_7.png
+
+https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/code2_8.png
+
+https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/code2_9.png
+
 ### Output:
 The output is as follows,
+
