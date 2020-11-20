@@ -39,23 +39,39 @@ Created an SQLite application to display employee and employer details. Added th
 ### Output:
 The output is as follows,
 
+The home screen of the application is as shown below,
+
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/Output1_1.png)
 
-![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/Output1_2.png)
+On selecting the employer button on the home screen, it navigates to the following screen where user can enter the employer details,
 
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/Output1_3.png)
 
+The record is saved by clicking on the 'SAVE' button and displayed to the user upon clicking the 'SEARCH' button.
+
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/Output1_4.png)
+
+The record details entered can be updated by clicking on the 'UPDATE' button.
 
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/Output1_5.png)
 
+Once the record is updated, the success message can be shown as mentioned below,
+
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/Output1_6.png)
+
+The record can be deleted upon clicking the 'DELETE' button. Once the record is deleted, the success message can be shown as mentioned below,
 
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/Output1_7.png)
 
+On selecting the employee button on the home screen, it navigates to the following screen where user can enter the employee details,
+
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/Output1_8.png)
 
+The record details entered can be updated by clicking on the 'UPDATE' button. Once the record is updated, the success message can be shown as mentioned below,
+
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/Output1_9.png)
+
+The employee record can be deleted upon clicking the 'DELETE' button. Once the record is deleted, the success message can be shown as mentioned below,
 
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP5/Documentation/Output1_10.png)
 
