@@ -15,3 +15,16 @@ SQLite, Firebase,and CRUD operations in both databases
 2. Add  the following functionalities to the app:
 * Log out
 * Delete feature
+
+### Source code:
+### Task_1: SQLite:
+Created an SQLite application to display employee and employer details. Added the functionalities of deleting employee or employer details and Updating employee details to the application. The source code is as follows,
+
+### Output:
+The output is as follows,
+
+### Task_2: Firebase:
+Created an Firebase application to signup or sign-in the user. Added the functionalities of logout and delete the user account to the application. The source code is as follows,
+
+### Output:
+The output is as follows,
