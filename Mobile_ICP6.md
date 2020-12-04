@@ -22,5 +22,30 @@ What medicines should I take?  - I think you have a fever. Please take this medi
 
 Code:
 
+The source code is as shown below,
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP6/Documentation/Code_1.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP6/Documentation/Code_2.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP6/Documentation/Code_3.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP6/Documentation/Code_4.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP6/Documentation/Code_5.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP6/Documentation/Code_6.png)
+
 Output:
 
+The output is as shown below,
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP6/Documentation/Output_1.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP6/Documentation/Output_2.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP6/Documentation/Output_3.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP6/Documentation/Output_4.png)
+
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP6/Documentation/Output_5.png)
