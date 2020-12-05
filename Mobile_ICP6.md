@@ -1,8 +1,8 @@
 ## Name: Rupa Sri Doppalapudi
 ## Mobile_Lesson6: Speech to Text and Text to Speech
 
-### Lesson Overview:In this lesson, we are going to discussspeech to text and text to speech applications
-### Programming elements:Speech to Text and Text to Speech
+### Lesson Overview: In this lesson, we are going to discuss speech to text and text to speech applications
+### Programming elements: Speech to Text and Text to Speech
 
 ### Source Code: https://umkc.box.com/s/xuh2lhpax7hit4j4nbj0glihas9p8iiw
 ### In Class Programming (ICP): Create a Medical Assistant Application in the following steps.
@@ -48,15 +48,15 @@ Now the user clicks on the mic button to say hello and the app replies ( speaks 
 
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP6/Documentation/Output_2.png)
 
-When the user says "I am not feeling well. What should I do?" the app speaks "I can understand. Please tell your symptoms in short." and displays the same to the user.
+Whenever the user says "I am not feeling well. What should I do?" the app speaks "I can understand. Please tell your symptoms in short." and displays the same to the user.
 
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP6/Documentation/Output_3.png)
 
-When the user says "What time is it?" the app replies ( speaks and displays ) "The time is +<current time>".
+Once the user says "What time is it?" the app replies ( speaks and displays ) "The time is +<current time>".
 
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP6/Documentation/Output_4.png)
 
-When the user says "Thank you, my Medical Assistant." the app replies "Thank you too + <user name>+ Take care".
-When the user says "What medicines should I take?" the app speaks "I think you have a fever. Please take this medicine." and displays the same to the user.
+Whenever the user says "Thank you, my Medical Assistant." the app replies "Thank you too + <user name>+ Take care".
+Once the user says "What medicines should I take?" the app speaks "I think you have a fever. Please take this medicine." and displays the same to the user.
 
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP6/Documentation/Output_5.png)
