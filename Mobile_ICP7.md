@@ -29,13 +29,23 @@ The Source code is as follows,
 ### Output:
 The output is as shown below,
 
+The Calendar view is created successfully. Displays the current date as follows,
+
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP7/Documentation/Output_1.png)
+
+When the user clicks on any date, then the date will be displayed as selected date as shown in the below image,
 
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP7/Documentation/Output_2.png)
 
+Upon selecting the add button by the user, it navigates to calendar event as shown below,
+
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP7/Documentation/Output_3.png)
 
+Calendar event is created successfully.
+
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP7/Documentation/Output_4.png)
+
+Generating signed APK for the source code,
 
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP7/Documentation/Output_5.png)
 
@@ -52,5 +62,7 @@ The output is as shown below,
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP7/Documentation/Output_11.png)
 
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP7/Documentation/Output_12.png)
+
+Signed APK for the source code is generated successfully as shown below,
 
 ![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Mobile_ICP7/Documentation/Output_13.png)
