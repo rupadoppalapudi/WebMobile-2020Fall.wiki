@@ -49,81 +49,81 @@ The output screens for the project is as shown below,
 
 Main Screen For the Application:
 
-https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/1.png
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/1.png)
 
 Learn more page :
 
-https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/2.png
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/2.png)
 
 Login as Guest:
 
-https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/3.png
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/3.png)
 
 Guest Welcome Screen:
 
-https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/4.png
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/4.png)
 
 Guest Trip Planner:
 
-https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/5.png
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/5.png)
 
 Guest Trip Planner:
 
-https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/6.png
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/6.png)
 
 Guest Trip Planner-Accessibility Selector:
 
-https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/7.png
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/7.png)
 
 Guest Trip Planner- View by Map:
 
-https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/8.png
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/8.png)
 
-https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/9.png
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/9.png)
 
 Guest Trip Planner- Book a Suite:
 
-https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/10.png
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/10.png)
 
-https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/11.png
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/11.png)
 
 Guest Trip Planner- Facilities and Preferences of a Customer:
 
-https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/12.png
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/12.png)
 
-https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/13.jpeg
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/13.png)
 
 Room Booked Summary:
 
-https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/14.png
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/14.png)
 
 Call in to Book Room:
 
-https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/15.png
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/15.png)
 
-https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/16.png
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/16.png)
 
 Service Request from Guest:
 
-https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/17.png
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/17.png)
 
-https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/18.png
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/18.png)
 
 Staff Login Page:
 
-https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/19.png
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/19.png)
 
-https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/20.png
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/20.png)
 
 Hotel Staff to check messages and respond:
 
-https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/21.png
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/21.png)
 
 Emergency Help:
 
-https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/22.png
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/22.png)
 
-https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/23.png
+![](https://github.com/rupadoppalapudi/WebMobile-2020Fall/blob/master/2020Fall-Web/Project_Mobile/Documentation/23.png)
 
 In case of FIRE:
 
