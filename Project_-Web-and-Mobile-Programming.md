@@ -140,15 +140,15 @@ In case of FIRE:
 
 ### Individual Contribution: 
 
-Rupa Sri - Features in the UI for guests, dataset2 (Kaggle), software design, Research about existing projects and references, Code for the Accessibility,  Emergency, Navigation to hotels and preferences of the customers.
+Rupa Sri - Features in the UI for guests, dataset2 (Kaggle), software design, Research about existing projects and references, Code for the Accessibility,  Emergency, Navigation to hotels and preferences of the customers
 
-Madhuri Sarode – Coming up with the idea, UI screens plan, data fields for users in UI screen, Code for signup, login and learn more about the data, Firebase database application.
+Madhuri Sarode – UI screens plan, coming up with the UI screen idea, data fields for users in UI screen, Code for signup, login and learn more about the data, Firebase database application
 
 Sai Srinivas - Features in the UI for guests, dataset1 (Kaggle), Implementation ideas, Code for the Home screen and list of hotels
 
 Presentation Link: https://drive.google.com/file/d/1DPqc9_RBNV1S2uANMvs9czZvPPsahPKj/view?usp=sharing
 
-Git Hub Link: 
+Git Hub Link: https://github.com/rupadoppalapudi/WebMobile-2020Fall/tree/master/2020Fall-Web/Project_Mobile/Source/HotelManagementApplication
 
 Video Link: https://drive.google.com/file/d/1DMkZEJPOjljp9GYLKnHiHr6Soh89uWZq/view?usp=sharing
 
